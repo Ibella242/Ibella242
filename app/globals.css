@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-base text-text antialiased;
+  background-image: radial-gradient(circle at 20% 0%, rgba(124, 92, 255, 0.12), transparent 25%), radial-gradient(circle at 80% 0%, rgba(36, 211, 238, 0.08), transparent 22%);
+}
+
+::selection {
+  background: rgba(124, 92, 255, 0.45);
+  color: #fff;
+}
+
+@layer components {
+  .container-width {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-space {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  .glass-panel {
+    @apply rounded-[28px] border border-line bg-white/5 backdrop-blur-xl shadow-card;
+  }
+
+  .section-label {
+    @apply mb-4 inline-flex items-center rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold uppercase tracking-[0.24em] text-accentSoft;
+  }
+
+  .headline-xl {
+    @apply text-4xl font-semibold leading-tight sm:text-5xl lg:text-7xl;
+  }
+
+  .headline-lg {
+    @apply text-3xl font-semibold leading-tight sm:text-4xl lg:text-5xl;
+  }
+
+  .body-lg {
+    @apply text-base leading-7 text-slate-300 sm:text-lg;
+  }
+
+  .primary-button {
+    @apply inline-flex items-center justify-center rounded-full bg-gradient-to-r from-accent to-accentSoft px-6 py-4 text-base font-semibold text-white shadow-glow transition duration-300 hover:-translate-y-0.5 hover:opacity-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accentSoft;
+  }
+
+  .secondary-button {
+    @apply inline-flex items-center justify-center rounded-full border border-white/10 bg-white/5 px-6 py-4 text-base font-semibold text-white transition duration-300 hover:border-white/20 hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white;
+  }
+
+  .grid-cards {
+    @apply grid gap-5 md:grid-cols-2 xl:grid-cols-3;
+  }
+}
